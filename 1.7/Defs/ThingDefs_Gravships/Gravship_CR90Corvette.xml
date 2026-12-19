@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+	<ThingDef Name="guy762_SWGravshipOverlay_CR90Corvette" ParentName="guy762_SWGravshipOverlayBASE">
+		<defName>guy762_SWGravshipOverlay_CR90Corvette</defName>
+		<label>CR90 Corvette</label>
+		<graphicData>
+			<texPath>Gravships/CR90Corvette/CR90Corvette</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(78,155)</drawSize>
+
+			<drawOffset>(0,0,0)</drawOffset>
+
+			<shaderType>CutoutComplex</shaderType>
+			<color>(125,50,50)</color> <!-- rebel red -->
+		</graphicData>
+		<size>(1,1)</size>
+		<!-- <size>(25,75)</size> -->
+		<uiIconScale>0.02</uiIconScale>
+		<costList>
+			<KOTOR_AlloyDurasteel>56</KOTOR_AlloyDurasteel>
+			<ComponentSpacer>1</ComponentSpacer>
+		</costList>
+		<statBases>
+		  <MaxHitPoints>11200</MaxHitPoints>
+		  <WorkToBuild>44800</WorkToBuild>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Effecter">
+				<effecterDef>guy762_ShipAuraEffecter_CR90Corvette</effecterDef>
+			</li>
+		</comps>
+		
+		<building>	
+			<relatedBuildCommands>
+				<li>guy762_ShipTech_CR90Thruster</li>
+				<li>guy762_ShipTech_CR90Reactor</li>
+				<li>guy762_SWTurret_CR90_AAPointDefenseBeam</li>
+				<li>guy762_SWGravshipTurret_CR90Turbolaser</li>
+				<li>guy762_SWGravshipTurret_CR90Radar</li>
+			</relatedBuildCommands>
+		</building>
+		
+		<researchPrerequisites>
+		  <!-- <li>CEC_KDY_Victory_Parts</li> -->
+		</researchPrerequisites>
+	</ThingDef>
+	
+	
+	<EffecterDef>
+		<defName>guy762_ShipAuraEffecter_CR90Corvette</defName>
+		<children>
+		  <li>
+			<subEffecterClass>SubEffecter_Sustainer</subEffecterClass>
+			<soundDef>kotorsound_ShipAmbience_RaiderCorvette</soundDef>
+		  </li>
+		  <li>
+			<subEffecterClass>SubEffecter_SoundIntermittent</subEffecterClass>
+			<soundDef>kotorsound_SubtleRepComMetalCreaking</soundDef>
+			<intermittentSoundInterval><min>1000</min><max>2500</max></intermittentSoundInterval>
+			<!-- <intermittentSoundInterval><min>100</min><max>250</max></intermittentSoundInterval> -->
+		  </li>
+		</children>
+	</EffecterDef>
+	
+	
+	
+	
+	
+	
+	
+	
+	<ThingDef ParentName="guy762_SWGravshipOverlay_CR90Corvette">
+		<defName>guy762_SWGravshipOverlay_CR90FarStar</defName>
+		<label>"FarStar" CR90 Corvette</label>
+		<graphicData>
+			<texPath>Gravships/CR90Corvette/FarStar</texPath>
+			<color>(190,40,60)</color> <!-- galactic republic red -->
+		</graphicData>
+	</ThingDef>
+	
+	<ThingDef ParentName="guy762_SWGravshipOverlay_CR90Corvette">
+		<defName>guy762_SWGravshipOverlay_CR90Super</defName>
+		<label>CR90 Frigate</label>
+		<graphicData>
+			<texPath>Gravships/CR90Corvette/CR90Super</texPath>
+			<color>(205,125,20)</color> <!-- new republic orange -->
+		</graphicData>
+	</ThingDef>
+	
+	
+	
+	
+	<!-- guy762_SoS2ShipPrefab_ -->
+	
+
+	
+</Defs>
